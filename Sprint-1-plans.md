@@ -1,6 +1,6 @@
 # User Stories
 ## FR1.
-### Description As a user, I want to create an account so that I have streamlined functionality as either a customer or administrator
+### As a user, I want to create an account so that I have streamlined functionality as either a customer or administrator
 ### Tasks
      - Create user login UI
      - Set up user authentication with Firebase
