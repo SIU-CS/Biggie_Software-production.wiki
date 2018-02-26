@@ -13,11 +13,11 @@
      2) Fill the database with stall information and default statuses set to unpaid
      3) Run a simulation that changes stall information to paid and show how long it was paid for
      4) Point purchased stall to the specific user that purchased time there
-## FR2. Add/View Time
+## FR3. Add/View Time
 ### As a user, I want to see how much time I have left at a stall and extend it if need be
 ### Tasks
      1) Create UI to display user's purchased stall and show time left
      2) Add functionality to purchase extended time and assure database can see this extension
-     3) Assure extension hits the database by refreshing the UI to reflect extension
+     3) Assure extension hits the database by refreshing the UI to reflect new purchased time
 
 
